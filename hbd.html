@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Wishes</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            padding: 50px;
+            color: #333;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            padding: 30px;
+            max-width: 400px;
+            margin: auto;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            color: #ff6f91;
+            font-size: 2.5em;
+        }
+
+        p {
+            font-size: 1.2em;
+            margin: 20px 0;
+        }
+
+        input[type="text"] {
+            padding: 12px;
+            width: 85%;
+            margin: 15px 0;
+            border: 2px solid #ff6f91;
+            border-radius: 15px;
+            font-size: 1em;
+            outline: none;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        input[type="text"]:focus {
+            border-color: #ff3e6c;
+            box-shadow: 0 0 8px rgba(255, 110, 145, 0.8);
+        }
+
+        button {
+            background-color: #ff6f91;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        button:hover {
+            background-color: #ff3e6c;
+            transform: scale(1.05);
+        }
+
+        #surpriseMessage {
+            display: none;
+            font-weight: bold;
+            color: #ff3e6c;
+            margin-top: 20px;
+            animation: popIn 0.5s ease forwards;
+        }
+
+        img {
+            max-width: 100%;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes popIn {
+            from { opacity: 0; transform: scale(0.5); }
+            to { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Happy Birthday!</h1>
+        <img src="https://Gowri.jepg/350x150.png?text=Happy+Birthday!" alt="Birthday Image">
+        <p>Wishing you a day filled with love, joy, and happiness. Have an amazing celebration!</p>
+        <input type="text" id="nameInput" placeholder="Enter your name">
+        <button onclick="showMessage()">Click for a Surprise!</button>
+        <p id="surpriseMessage"></p>
+        <video controls>
+            <source src="https://youtu.be/html/mov_bbb.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <script>
+        function showMessage() {
+            var name = document.getElementById('nameInput').value;
+            var surpriseMessage = document.getElementById('surpriseMessage');
+            var message = name ? `🎉 Happy Birthday, ${name}! 🎂🎁` : '🎉 You are awesome! 🎂🎁';
+            surpriseMessage.innerText = message;
+            surpriseMessage.style.display = 'block';
+        }
+    </script>
+</body>
+</html>
